@@ -1,0 +1,48 @@
+form {
+    width: 25%; 
+    background-color: #231942;
+    border: solid #D00000 1px;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 200px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    box-shadow: 10px 10px 7px #9F86C0   ;
+}
+
+label {
+    font-size: 17px;
+    font-family: calibri;
+        color: #fff;
+}
+
+input {
+ 
+    border: none;
+    border-radius: 3px; 
+}
+
+#entrar {    background-color: #8C86AA; 
+    width: 80%;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 6px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+}
+
+#entrar input {
+    background-color: #8C86AA;       
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+}

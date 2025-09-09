@@ -1,0 +1,65 @@
+header{
+    width:90%;
+    background-color: #ededed;
+    border: solid #c0c0c0 1px;
+    box-shadow: 7px 5px 4px rgba(0,0,0,0.4);
+    margin:0px auto; /* 0px em cima/em baixo; auto esquerda/direita*/
+    display:flex; /* ativa as propriedades flexbox */
+    color: #000;
+    font-family:tahoma;
+    font-size:30px;
+    align-items: center;
+    text-align: center;
+}
+
+
+header h1 {
+    flex: 80%;
+}
+
+header a {
+    flex: 20%;
+    text-decoration: none;
+    color: #000;
+}
+
+
+
+nav{
+    width: 90%;
+    background-color: #c0c0c0;
+    margin: 20px auto;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    box-shadow: 7px 5px 4px rgba(0,0,0,0.4);
+    display:flex;
+    flex-direction: row;
+}
+
+nav a{
+    flex:1; /*distribui os links na caixa uniformemente*/
+    color:black;
+    font-family: calibri;
+    font-size:16px;
+    text-decoration: none; /* retira o sublinhado*/
+}
+
+nav a:hover{
+    color:red;
+}
+
+main{
+  width: 90%; /* largura */
+  height: 600px; /* altura */
+  margin: 20px auto;
+  background-color: red;
+  box-shadow: 7px 5px 4px rgba(0,0,0,0.4);
+}
+
+footer{
+  width: 90%; /* largura */
+  height: 30px; /* altura */
+  margin: 20px auto;
+  background-color: #336699;
+  box-shadow: 7px 5px 4px rgba(0,0,0,0.4);    
+}
